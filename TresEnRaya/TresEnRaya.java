@@ -1,7 +1,7 @@
 package TresEnRaya;
 public class TresEnRaya {
 
-    private char[][] tablero;
+    private char[][] tablero = new char[3][3];
     private char jugadorActual;
 
     public void jugar(int fila, int columna) {
