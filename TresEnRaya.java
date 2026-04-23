@@ -6,9 +6,9 @@ public class TresEnRaya {
     public void jugar(int fila, int columna) {
 
         // requerimiento Una pieza puede estar colocada en un espacio de un tablero 3x3
-        if (fila < 0 || fila > 2) throw new RunTimeException("Fila fuera de rango"); //prueba 1: eje x o fila fuera de rango
-        if (columna < 0 || columna > 2) throw new RunTimeException("Columna fuera de rango"); //prueba 2: eje y o columna fuera de rango
-        if (tablero[fila][columna] != ' ') throw new RunTimeException("Casilla ocupada"); //prueba 3: casilla ya ocupada
+        if (fila < 0 || fila > 2) throw new RuntimeException("Fila fuera de rango"); //prueba 1: eje x o fila fuera de rango
+        if (columna < 0 || columna > 2) throw new RuntimeException("Columna fuera de rango"); //prueba 2: eje y o columna fuera de rango
+        if (tablero[fila][columna] != ' ') throw new RuntimeException("Casilla ocupada"); //prueba 3: casilla ya ocupada
 
         char jugador = siguienteJugador(); //prueba 4: turno del jugador correcto
         tablero[fila][columna] = jugador; //prueba 5: pieza colocada correctamente
@@ -20,7 +20,7 @@ public class TresEnRaya {
         if (jugadorActual == ' '){
             return 'X';
         } else if (jugadorActual == 'X') {
-            return 'O';
+            return '+';
         } else {
             return 'X';
         }
