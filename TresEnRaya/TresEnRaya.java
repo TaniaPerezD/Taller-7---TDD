@@ -1,3 +1,4 @@
+package TresEnRaya;
 public class TresEnRaya {
 
     private char[][] tablero;
